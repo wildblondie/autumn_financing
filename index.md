@@ -107,6 +107,3 @@ image: https://wildblondie.github.io/autumn_financing/autumn_financing.jpg
 5. **永遠以物理現實與底層數學校驗一切敘事：** 無論面對華爾街的科技造神、銀行經紀的理財藍圖，還是官僚系統的「紙面合規」，永遠多問一句：底層的現金流從哪裡來？風險最終轉嫁給了誰？物理約束與安全冗餘是否真的存在？
 
 一個社會不可能靠衍生品來維修電梯、撲滅大火或治癒疾病，一個人也不可能靠金融幻覺獲得真正的安身立命。當喧囂的金融泡沫終有一天必須與物理現實對齊時，能夠安然渡過風暴的，永遠是那些零負債、低消耗、頭腦清醒，且手握真實本領的人。■
-<p align="center" style="margin-top: 3em; margin-bottom: 2em; letter-spacing: 0.5em; opacity: 0.6;">
-  ❖
-</p>
