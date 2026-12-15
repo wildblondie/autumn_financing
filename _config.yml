@@ -1,4 +1,2 @@
 title: 金融化之秋的清醒劑
-theme: minima
-minima:
-  skin: dark
+theme: jekyll-theme-minimal
