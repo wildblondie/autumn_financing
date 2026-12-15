@@ -1,0 +1,45 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+body {
+  background-color: #16181c;
+  color: #d8dee9;
+}
+
+h1, h2, h3, h4, h5, h6, strong, th {
+  color: #ffffff;
+}
+
+a {
+  color: #58a6ff;
+}
+
+a:hover, a:focus {
+  color: #79c0ff;
+}
+
+blockquote {
+  border-left: 3px solid #4c566a;
+  color: #a0aab8;
+}
+
+code, pre {
+  background-color: #22252a;
+  border-color: #333842;
+  color: #e5e9f0;
+}
+
+/* Hides the left repo sidebar and centers your article */
+header, footer {
+  display: none;
+}
+
+section {
+  width: 100%;
+  max-width: 720px;
+  float: none;
+  margin: 0 auto;
+  padding-bottom: 40px;
+}
