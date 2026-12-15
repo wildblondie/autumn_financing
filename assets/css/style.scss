@@ -5,7 +5,32 @@
 
 body {
   background-color: #16181c;
-  color: #d8dee9;
+  color: #e6eaf0;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "Microsoft JhengHei", "Noto Sans TC", sans-serif;
+  font-size: 18px;        /* Increased from default 14px for comfortable reading */
+  line-height: 1.85;      /* Extra vertical breathing room between Chinese lines */
+  letter-spacing: 0.03em; /* Slight spacing so dense Chinese characters don't blur together */
+}
+
+p, li {
+  margin-bottom: 1.35em;  /* Clear gap between paragraphs */
+}
+
+h1 {
+  font-size: 1.85em;
+  line-height: 1.35;
+  margin-bottom: 0.8em;
+}
+
+h2 {
+  font-size: 1.45em;
+  margin-top: 1.8em;
+  margin-bottom: 0.6em;
+}
+
+h3 {
+  font-size: 1.2em;
+  margin-top: 1.4em;
 }
 
 h1, h2, h3, h4, h5, h6, strong, th {
@@ -22,7 +47,8 @@ a:hover, a:focus {
 
 blockquote {
   border-left: 3px solid #4c566a;
-  color: #a0aab8;
+  color: #b8c2d0;
+  font-size: 0.95em;
 }
 
 code, pre {
@@ -31,15 +57,16 @@ code, pre {
   color: #e5e9f0;
 }
 
-/* Hides the left repo sidebar and centers your article */
+/* Hides the left repo sidebar and widens the reading column slightly for larger text */
 header, footer {
   display: none;
 }
 
 section {
   width: 100%;
-  max-width: 720px;
+  max-width: 760px;
   float: none;
   margin: 0 auto;
-  padding-bottom: 40px;
+  padding: 20px 18px 50px 18px;
+  box-sizing: border-box;
 }
